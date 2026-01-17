@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(221, 212, 201);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+#heading{
+    padding-bottom: 10px;
+    color: rgb(221, 212, 201);
+}
+.box{
+    width: 30%;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    
+    background-color: rgb(54, 50, 44);
+    margin: 0 auto;
+    border-radius: 20px;
+}
+
+#cont{
+    background-color: rgb(30, 28, 24);
+    width: 100%;
+    height: 50%;
+    display: flex;
+    box-shadow: 0px 25px 25px rgb(54, 50, 44,0.8);
+    border-radius: 20px;
+    flex-direction: column;
+    justify-content: center;
+}
+#cont p{
+    color: rgb(221, 212, 201);
+    padding-left: 20px;
+    
+}
+#btn-1{
+    background-color: rgb(221, 212, 201);
+    border: 2px solid rgb(30, 28, 24);
+    color: rgb(30, 28, 24);
+    border-radius: 15px;
+    box-shadow: 0px 25px 25px rgb(54, 50, 44,0.8);
+    font-size: 20px;
+}
+#btn-2{
+    background-color: rgb(221, 212, 201);
+    border: 2px solid rgb(30, 28, 24);
+    color: rgb(30, 28, 24);
+    border-radius: 15px;
+    box-shadow: 0px 25px 25px rgb(54, 50, 44,0.8);
+    font-size: 20px;
+}
+#btn{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    height: 15%;
+    gap: 10px;
+    margin-top: 50px;
+}
+#writer{
+    font-size: 13px;
+    padding-top: 20px;
+}
+#quote{
+    font-size: 15px;
+}
+@media (max-width:500px) {
+    .box{
+        width: 90%;
+        height: 90%;
+        padding: 10px;
+    }
+    #heading{
+        text-align: center;
+    }
+
+}
